@@ -9,3 +9,14 @@ This project explores converting stylus-based handwritten mathematics into LaTeX
 
 ## Status
 Scaffold only.
+
+
+## MVP Data Contract
+
+Input:
+- Sequence of stroke points: (x, y, Δt, pen_state)
+
+Output:
+- Tokenized LaTeX sequence
+
+This contract is fixed for the MVP.
